@@ -1,0 +1,84 @@
+/*
+ * style-login.css
+ *
+ * Objetivo: Estilizar a tela/formulário de login de forma isolada.
+ * Este arquivo utiliza as variáveis definidas em style-global.css.
+ */
+
+/* === 1. Layout da Página de Login === */
+.login-page {
+    /* Centraliza o formulário na tela */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Ocupa a altura total da viewport */
+    background-color: var(--cor-secundaria); /* Fundo específico para o login */
+}
+
+/* === 2. Estilo do Formulário (Card) === */
+.login-form {
+    background-color: white;
+    padding: var(--espaco-xl);
+    border-radius: var(--espaco-sm);
+    box-shadow: var(--sombra-leve); /* Sombra definida globalmente */
+    width: 100%;
+    max-width: 400px; /* Limita a largura do formulário */
+}
+
+.login-form h2 {
+    text-align: center;
+    color: var(--cor-primaria);
+    margin-bottom: var(--espaco-xl);
+}
+
+/* === 3. Estilo dos Campos do Formulário === */
+.form-group {
+    margin-bottom: var(--espaco-lg);
+}
+
+.form-group label {
+    display: block; /* Garante que o label ocupe sua própria linha */
+    margin-bottom: var(--espaco-xs);
+    font-weight: bold;
+    font-size: 0.9em;
+}
+
+.form-group input[type="text"],
+.form-group input[type="password"] {
+    width: 100%;
+    padding: var(--espaco-sm);
+    border: 1px solid #ccc;
+    border-radius: var(--espaco-xs);
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus {
+    border-color: var(--cor-primaria);
+    outline: none; /* Remove o outline padrão do navegador */
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+/* === 4. Estilo do Botão de Envio (Login) === */
+.btn-login {
+    width: 100%;
+    /* Utiliza a classe global .btn-primario, mas customiza */
+    padding: var(--espaco-md);
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-top: var(--espaco-sm);
+}
+
+/* Link de "Esqueceu a senha?" */
+.forgot-password {
+    display: block;
+    text-align: center;
+    margin-top: var(--espaco-md);
+    color: var(--cor-secundaria);
+    font-size: 0.9em;
+}
+
+.forgot-password:hover {
+    color: var(--cor-primaria);
+    text-decoration: underline;
+}

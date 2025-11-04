@@ -1,0 +1,84 @@
+/*
+ * style-global.css
+ *
+ * Objetivo: Definir estilos base (cores, fontes, espaçamentos) e
+ * estilos que se aplicam a todo o projeto.
+ */
+
+/* === 1. Variáveis CSS Globais (Custom Properties) === */
+:root {
+    /* Cores */
+    --cor-primaria: #007bff;        /* Azul principal */
+    --cor-secundaria: #6c757d;      /* Cinza secundário */
+    --cor-fundo: #f8f9fa;           /* Cinza claro para fundo */
+    --cor-texto-principal: #343a40; /* Cinza escuro */
+    --cor-sucesso: #28a745;         /* Verde */
+    --cor-erro: #dc3545;            /* Vermelho */
+
+    /* Tipografia */
+    --fonte-principal: 'Arial', sans-serif;
+    --tamanho-base-fonte: 16px;
+
+    /* Espaçamentos */
+    --espaco-xs: 4px;
+    --espaco-sm: 8px;
+    --espaco-md: 16px;
+    --espaco-lg: 24px;
+    --espaco-xl: 32px;
+
+    /* Sombras */
+    --sombra-leve: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* === 2. Estilos Base (Aplicados ao Body) === */
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto-principal);
+    font-family: var(--fonte-principal);
+    font-size: var(--tamanho-base-fonte);
+    line-height: 1.5; /* Espaçamento entre linhas padrão */
+    -webkit-font-smoothing: antialiased; /* Melhoria de renderização de fonte */
+}
+
+/* === 3. Tipografia Global === */
+h1, h2, h3 {
+    color: var(--cor-texto-principal);
+    margin-bottom: var(--espaco-md);
+    line-height: 1.2;
+}
+
+h1 { font-size: 2.5em; } /* Ex: Título principal */
+h2 { font-size: 2em; }
+h3 { font-size: 1.5em; }
+
+p {
+    margin-bottom: var(--espaco-sm);
+}
+
+/* === 4. Classes de Utilidade (Gerais) === */
+
+/* Botão padrão */
+.btn {
+    display: inline-block;
+    padding: var(--espaco-sm) var(--espaco-md);
+    border-radius: var(--espaco-xs);
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primario {
+    background-color: var(--cor-primaria);
+    color: white;
+}
+
+.btn-primario:hover {
+    background-color: #0056b3; /* Um tom mais escuro */
+}
+
+/* Container de conteúdo */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--espaco-lg) 0;
+}

@@ -1,0 +1,55 @@
+/*
+ * style-reset.css
+ *
+ * Objetivo: Zerar margens, paddings e outros estilos padrão
+ * de elementos comuns para garantir consistência entre navegadores.
+ */
+
+* {
+    /* Aplica box-sizing: border-box para facilitar o cálculo de layout */
+    box-sizing: border-box;
+}
+
+html, body {
+    /* Define uma altura base para o body e html */
+    height: 100%;
+    /* Remove margem padrão do body */
+    margin: 0;
+    padding: 0;
+}
+
+/* Remove margens e paddings padrão de elementos de bloco */
+body, h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+dl, dd, ol, ul, figure, hr, form, fieldset, legend {
+    margin: 0;
+    padding: 0;
+}
+
+/* Garante que listas não tenham estilos de lista por padrão */
+ol, ul {
+    list-style: none;
+}
+
+/* Remove sublinhado padrão de links e redefine cor */
+a {
+    text-decoration: none;
+    color: inherit; /* Mantém a cor do elemento pai por enquanto */
+}
+
+/* Reseta o estilo de botões para facilitar a customização */
+button, input, select, textarea {
+    font-family: inherit; /* Herda a fonte do body */
+    font-size: 100%;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+/* Define display: block para imagens para remover possíveis espaçamentos */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
